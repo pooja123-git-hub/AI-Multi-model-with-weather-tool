@@ -26,6 +26,12 @@
     "@nestjs/cli": "^11.0.16",
     "@nestjs/mapped-types": "*",
     "ai": "^6.0.97",
-    "backend": "^0.0.0"
+    "backend": "^0.0.0",
+    "bootstrap": "^5.3.8",
+    "formik": "^2.4.9",
+    "react-bootstrap": "^2.10.10",
+    "react-toastify": "^11.0.5",
+    "yup": "^1.7.1",
+    "zustand": "^5.0.12"
   }
 }

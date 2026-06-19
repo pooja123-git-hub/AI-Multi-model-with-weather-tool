@@ -21,7 +21,7 @@ export default function WeatherCard({data}:WeatherCardProps){
         }
     }
   return (
-  <div className="bg-gradient-to-br from-blue-500 to-blue-700 rounded-lg p-4 text-white shadow-lg">
+  <div className="bg-linear-to-br from-blue-500 to-blue-700 rounded-lg p-4 text-white shadow-lg">
     
     <div className="flex items-center justify-between mb-3">
       <h3 className="text-lg font-semibold">{data?.location}</h3>

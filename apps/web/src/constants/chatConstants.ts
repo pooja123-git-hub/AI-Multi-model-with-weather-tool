@@ -1,0 +1,3 @@
+export const CHAT_CONSTANTS = {
+    AUTHREGISTER: "AUTH_REGISTER",
+}
